@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1,AUC
+Decision Tree,0.97,0.538,0.838,0.655,0.906
+SVM,0.926,0.3,0.897,0.45,0.971
+KNN,0.932,0.295,0.721,0.419,0.875
+Logistic Regression,0.862,0.182,0.868,0.3,0.938
+Naive Bayes,0.784,0.119,0.838,0.208,0.854
