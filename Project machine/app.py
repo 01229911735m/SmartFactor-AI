@@ -2,13 +2,14 @@ import joblib
 import numpy as np
 import pandas as pd
 import streamlit as st
-
+from pathlib import Path
 st.set_page_config(page_title="Machine Failure Prediction", page_icon="🛠️")
 
 
 @st.cache_resource
 def load_artifact():
-    return joblib.load("failure_model.joblib")
+   model_path = Path(__file__).parent / "failure_model.joblib"
+return joblib.load(model_path)
 
 
 def add_features(d):
