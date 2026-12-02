@@ -8,8 +8,8 @@ st.set_page_config(page_title="Machine Failure Prediction", page_icon="🛠️")
 
 @st.cache_resource
 def load_artifact():
-   model_path = Path(__file__).parent / "failure_model.joblib"
-return joblib.load(model_path)
+    model_path = Path(__file__).parent / "failure_model.joblib"
+    return joblib.load(model_path)
 
 
 def add_features(d):
